@@ -645,7 +645,7 @@ details.more { background: none; border: 0; border-top: 1px solid var(--line); b
 
 /* Autism levels: step scale. All panels show without scripts. */
 .lv { margin-top: 28px; }
-.lv-pick { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.lv-pick { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .lv-pick[hidden] { display: none; }
 .lv-pick button { min-height: 76px; padding: 12px 14px; text-align: left; font: 500 .92rem/1.3 var(--sans); color: var(--ink); background: none; border: 0; border-top: 2px solid var(--line); cursor: pointer; }
 .lv-pick b { display: block; font: 700 1.7rem/1.1 var(--serif); }
