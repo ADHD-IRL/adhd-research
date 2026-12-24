@@ -15,6 +15,16 @@ document.addEventListener('click', (e) => {
 });
 window.matchMedia('(min-width: 901px)').addEventListener('change', (m) => { if (m.matches) setNav(false); });
 
+// Menu sections (dropdowns on wide screens)
+document.querySelectorAll('.nav-group').forEach((g) => {
+  const btn = g.querySelector('.nav-group-btn');
+  const set = (open) => { g.classList.toggle('open', open); btn.setAttribute('aria-expanded', String(open)); };
+  btn.addEventListener('click', () => set(!g.classList.contains('open')));
+  g.addEventListener('focusout', (e) => { if (e.relatedTarget && !g.contains(e.relatedTarget)) set(false); });
+  document.addEventListener('click', (e) => { if (!g.contains(e.target)) set(false); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && g.classList.contains('open')) { set(false); btn.focus(); } });
+});
+
 // Label table cells so tables can stack into cards on phones
 document.querySelectorAll('table.matrix').forEach((t) => {
   const heads = [...t.querySelectorAll('thead th')].map((th) => th.textContent.trim());

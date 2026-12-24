@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,600..800&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=6aab31a9e4">
+  <link rel="stylesheet" href="assets/style.css?v=d12bec9df9">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -41,7 +41,15 @@
     <nav id="site-nav" class="site-nav" aria-label="Site">
       <a href="help.html">Help today</a>
       <a href="science.html">The science</a>
-      <a href="autism-basics.html" aria-current="page">Autism</a>
+      <div class="nav-group is-current">
+        <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-autism">Autism</button>
+        <span class="nav-group-label">Autism</span>
+        <div id="nav-autism" class="nav-sub">
+          <a href="autism-basics.html" aria-current="page">Autism, explained</a>
+          <a href="autism-brain.html">The autistic brain</a>
+          <a href="autism.html">Autism and AuDHD</a>
+        </div>
+      </div>
       <a href="research.html">Research plan</a>
       <a href="ai.html">AI and discovery</a>
       <a href="review.html">Evidence review</a>
@@ -220,7 +228,8 @@
       </ol>
       <p>A note on words: many autistic adults prefer "autistic person", and others prefer "person with autism". If you aren't sure, ask.</p>
       <div class="grid">
-        <a class="path" href="autism.html"><span class="path-k">Autism and AuDHD</span><span class="path-d">The next step: what research shows when someone has both autism and ADHD, and what nobody has tested yet.</span><span class="path-go">Open Autism and AuDHD →</span></a>
+        <a class="path" href="autism-brain.html"><span class="path-k">The autistic brain</span><span class="path-d">What studies show about brain structure, wiring and chemical signals, and how sure we can be.</span><span class="path-go">Open The autistic brain →</span></a>
+        <a class="path" href="autism.html"><span class="path-k">Autism and AuDHD</span><span class="path-d">What research shows when someone has both autism and ADHD, and what nobody has tested yet.</span><span class="path-go">Open Autism and AuDHD →</span></a>
       </div>
       <details class="more-block">
         <summary>Sources for this page</summary>
@@ -246,7 +255,7 @@
   </section>
 
   <nav class="pager" aria-label="Pages">
-    <div class="wrap"><a class="pager-prev" href="science.html"><span>Previous</span>The science</a><a class="pager-next" href="autism.html"><span>Next</span>Autism and AuDHD</a></div>
+    <div class="wrap"><a class="pager-prev" href="science.html"><span>Previous</span>The science</a><a class="pager-next" href="autism-brain.html"><span>Next</span>The autistic brain</a></div>
   </nav>
 
 </main>
@@ -259,6 +268,6 @@
   </div>
 </footer>
 
-<script src="assets/app.js?v=6aab31a9e4"></script>
+<script src="assets/app.js?v=d12bec9df9"></script>
 </body>
 </html>

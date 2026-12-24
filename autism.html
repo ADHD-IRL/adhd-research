@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,600..800&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=6aab31a9e4">
+  <link rel="stylesheet" href="assets/style.css?v=d12bec9df9">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -41,7 +41,15 @@
     <nav id="site-nav" class="site-nav" aria-label="Site">
       <a href="help.html">Help today</a>
       <a href="science.html">The science</a>
-      <a href="autism-basics.html" aria-current="true">Autism</a>
+      <div class="nav-group is-current">
+        <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-autism">Autism</button>
+        <span class="nav-group-label">Autism</span>
+        <div id="nav-autism" class="nav-sub">
+          <a href="autism-basics.html">Autism, explained</a>
+          <a href="autism-brain.html">The autistic brain</a>
+          <a href="autism.html" aria-current="page">Autism and AuDHD</a>
+        </div>
+      </div>
       <a href="research.html">Research plan</a>
       <a href="ai.html">AI and discovery</a>
       <a href="review.html">Evidence review</a>
@@ -69,7 +77,7 @@
       <p class="eyebrow">The question</p>
       <h2>What happens when someone has both?</h2>
       <p class="inshort"><span>In short</span>Autism and ADHD occur together often. People with both describe being pulled two ways, wanting novelty and needing routine. Almost nobody has tested how that affects starting, switching and stopping tasks.</p>
-      <p>New to autism? Start with <a href="autism-basics.html">Autism, explained</a>.</p>
+      <p>New to autism? Start with <a href="autism-basics.html">Autism, explained</a>. For brain research, see <a href="autism-brain.html">The autistic brain</a>.</p>
       <p class="section-lede">"AuDHD" is a community word for being autistic and having ADHD. It is not a separate diagnosis. Until 2013 the US diagnostic manual did not allow both to be diagnosed together, so research on the combination is young. This page looks at what autism changes for people who also have ADHD, and at what is still unknown.</p>
       <div class="grid three">
         <article class="card">
@@ -276,7 +284,7 @@
   </section>
 
   <nav class="pager" aria-label="Pages">
-    <div class="wrap"><a class="pager-prev" href="autism-basics.html"><span>Previous</span>Autism explained</a><a class="pager-next" href="research.html"><span>Next</span>Research plan</a></div>
+    <div class="wrap"><a class="pager-prev" href="autism-brain.html"><span>Previous</span>The autistic brain</a><a class="pager-next" href="research.html"><span>Next</span>Research plan</a></div>
   </nav>
 
 </main>
@@ -289,6 +297,6 @@
   </div>
 </footer>
 
-<script src="assets/app.js?v=6aab31a9e4"></script>
+<script src="assets/app.js?v=d12bec9df9"></script>
 </body>
 </html>

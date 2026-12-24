@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,600..800&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=6aab31a9e4">
+  <link rel="stylesheet" href="assets/style.css?v=d12bec9df9">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -41,7 +41,15 @@
     <nav id="site-nav" class="site-nav" aria-label="Site">
       <a href="help.html">Help today</a>
       <a href="science.html">The science</a>
-      <a href="autism-basics.html">Autism</a>
+      <div class="nav-group">
+        <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-autism">Autism</button>
+        <span class="nav-group-label">Autism</span>
+        <div id="nav-autism" class="nav-sub">
+          <a href="autism-basics.html">Autism, explained</a>
+          <a href="autism-brain.html">The autistic brain</a>
+          <a href="autism.html">Autism and AuDHD</a>
+        </div>
+      </div>
       <a href="research.html">Research plan</a>
       <a href="ai.html">AI and discovery</a>
       <a href="review.html">Evidence review</a>
@@ -176,6 +184,6 @@
   </div>
 </footer>
 
-<script src="assets/app.js?v=6aab31a9e4"></script>
+<script src="assets/app.js?v=d12bec9df9"></script>
 </body>
 </html>
