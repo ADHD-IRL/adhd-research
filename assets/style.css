@@ -332,7 +332,7 @@ details.more-block { margin-top: 12px; }
 details.more-block > summary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--accent); font-weight: 600; cursor: pointer; list-style: none; }
 details.more-block > summary::-webkit-details-marker { display: none; }
 details.more-block > summary::before { content: "+"; font-size: 1.2rem; line-height: 1; }
-details.more-block[open] > summary::before { content: "2"; }
+details.more-block[open] > summary::before { content: "\2212"; }
 details.more-block[open] > summary { margin-bottom: 16px; }
 .pager { padding: 32px 0 48px; border-top: 1px solid var(--line); }
 .pager .wrap { display: flex; justify-content: space-between; gap: 16px; }
@@ -712,3 +712,7 @@ details.more { background: none; border: 0; border-top: 1px solid var(--line); b
 /* Home: explore list grouped like the menu */
 .explore-k { margin: 28px 0 10px; }
 .grid + .explore-k { margin-top: 40px; }
+
+/* Autism pages: says they sit apart from the research */
+.track { margin: 18px 0 0; padding: 10px 14px; max-width: 760px; border: 1px solid var(--line); border-left: 3px solid var(--accent); font-size: .95rem; color: var(--ink-soft); }
+.track strong { color: var(--ink); }
