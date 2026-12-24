@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,600..800&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=d12bec9df9">
+  <link rel="stylesheet" href="assets/style.css?v=7d6bb2a7fe">
   <script>(function(){var m={"abrain-adhd":"autism-brain.html","abrain-cells":"autism-brain.html","abrain-genes":"autism-brain.html","abrain-limits":"autism-brain.html","abrain-short":"autism-brain.html","abrain-signals":"autism-brain.html","abrain-structure":"autism-brain.html","abrain-wiring":"autism-brain.html","age":"review.html","agents":"ai.html","ai":"ai.html","ai-evidence":"review.html","assessment":"ai.html","audhd":"autism.html","audhd-add":"autism.html","audhd-assume":"autism.html","audhd-evidence":"autism.html","audhd-gaps":"autism.html","audhd-helps":"autism.html","audhd-study":"autism.html","audhd-with":"autism.html","autism-aspergers":"autism-basics.html","autism-myths":"autism-basics.html","autism-next":"autism-basics.html","autism-scale":"autism-basics.html","autism-signs":"autism-basics.html","autism-uneven":"autism-basics.html","autism-what":"autism-basics.html","beyond":"science.html","catalyst-evidence":"review.html","catalyst-ideas":"research.html","catalysts":"research.html","checking":"review.html","checklist":"help.html","delay":"science.html","engine":"ai.html","explain":"science.html","flow":"review.html","gaps":"review.html","implications":"review.html","initiation":"research.html","initiation-evidence":"research.html","initiation-gaps":"research.html","interest":"science.html","involved":"involved.html","known":"science.html","matrix":"help.html","measure":"review.html","measures":"research.html","medicines":"ai.html","method":"review.html","model":"science.html","naming":"research.html","neighbours":"research.html","o-delay":"science.html","o-interest":"science.html","o-value":"science.html","ov-d":"autism-brain.html","ov-t":"autism-brain.html","overview":"review.html","planned":"review.html","principles":"research.html","prioritizing":"science.html","profile":"science.html","pull-fill":"science.html","rater":"review.html","references":"involved.html","research":"research.html","search":"ai.html","sequencing":"ai.html","shrink":"review.html","signals":"research.html","simulation":"ai.html","six-workflows":"help.html","specific":"review.html","streams":"research.html","summary":"review.html","supplements":"help.html","tests":"review.html","threshold-line":"science.html","tips":"help.html","today":"help.html","transplant":"research.html","value":"science.html","variability":"review.html","verdict":"science.html","why":"science.html","workflows":"help.html"};var h=location.hash.slice(1);if(h&&m[h])location.replace(m[h]+"#"+h);})();</script>
 </head>
 <body>
@@ -40,8 +40,15 @@
     </a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav id="site-nav" class="site-nav" aria-label="Site">
-      <a href="help.html">Help today</a>
-      <a href="science.html">The science</a>
+      <div class="nav-group">
+        <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-adhd">ADHD</button>
+        <span class="nav-group-label">ADHD</span>
+        <div id="nav-adhd" class="nav-sub">
+          <a href="help.html">Help today</a>
+          <a href="science.html">The science</a>
+          <a href="review.html">Evidence review</a>
+        </div>
+      </div>
       <div class="nav-group">
         <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-autism">Autism</button>
         <span class="nav-group-label">Autism</span>
@@ -53,7 +60,6 @@
       </div>
       <a href="research.html">Research plan</a>
       <a href="ai.html">AI and discovery</a>
-      <a href="review.html">Evidence review</a>
       <a href="involved.html">Get involved</a>
     </nav>
   </div>
@@ -93,15 +99,22 @@
     <div class="wrap">
       <p class="eyebrow">What's here</p>
       <h2>Explore the site</h2>
-      <div class="grid two">
+      <h3 class="explore-k">ADHD</h3>
+      <div class="grid three">
         <a class="path" href="help.html"><span class="path-k">Help today</span><span class="path-d">Add what the boring task is missing: a one-minute picker for when you are stuck, six workflows for dull tasks, and honest ratings for supplements.</span><span class="path-go">Open Help today →</span></a>
         <a class="path" href="science.html"><span class="path-k">The science</span><span class="path-d">Why labels overlap, what ADHD research shows, why some tasks get started and others don't, and an interactive model to try.</span><span class="path-go">Open The science →</span></a>
+        <a class="path" href="review.html"><span class="path-k">Evidence review</span><span class="path-d">A systematic review of published meta-analyses across all seven research areas: the plan, the charts, the gaps, and what it changes.</span><span class="path-go">Open Evidence review →</span></a>
+      </div>
+      <h3 class="explore-k">Autism</h3>
+      <div class="grid three">
         <a class="path" href="autism-basics.html"><span class="path-k">Autism, explained</span><span class="path-d">A plain introduction to the spectrum: what each level looks like, what happened to Asperger's, signs in adults and common myths.</span><span class="path-go">Open Autism, explained →</span></a>
         <a class="path" href="autism-brain.html"><span class="path-k">The autistic brain</span><span class="path-d">What studies show about brain structure, wiring, cells and chemical signals in autism, how sure we can be, and how it compares with ADHD.</span><span class="path-go">Open The autistic brain →</span></a>
         <a class="path" href="autism.html"><span class="path-k">Autism and AuDHD</span><span class="path-d">What research shows about autism and having both conditions, whether the effects add up, eight gaps, and the assumption we are working from.</span><span class="path-go">Open Autism and AuDHD →</span></a>
+      </div>
+      <h3 class="explore-k">The program</h3>
+      <div class="grid three">
         <a class="path" href="research.html"><span class="path-k">Research plan</span><span class="path-d">A staged plan with five research streams, the Engagement Transplant Study, naming and classification, engagement catalysts, and what brain studies show about starting a task.</span><span class="path-go">Open Research plan →</span></a>
         <a class="path" href="ai.html"><span class="path-k">AI and discovery</span><span class="path-d">How AI can test thousands of combinations, play subject and clinician in simulation, and search for medicines, with people approving every step.</span><span class="path-go">Open AI and discovery →</span></a>
-        <a class="path" href="review.html"><span class="path-k">Evidence review</span><span class="path-d">A systematic review of published meta-analyses across all seven research areas: the plan, the charts, the gaps, and what it changes.</span><span class="path-go">Open Evidence review →</span></a>
         <a class="path" href="involved.html"><span class="path-k">Get involved and sources</span><span class="path-d">Ways to take part, the partners this work needs, and every reference behind the site.</span><span class="path-go">Open Get involved →</span></a>
       </div>
     </div>
@@ -113,7 +126,7 @@
       <h2>What's new</h2>
       <p class="inshort"><span>In short</span>Research, policy and site changes since October 2026, newest first. Each research item was checked against its published abstract; preprints are marked.</p>
       <ol class="news">
-        <li><time datetime="2026-12-23">23 Dec 2026</time><span class="news-k">Site</span><p>Autism now has its own menu section, with a new page: <a href="autism-brain.html">The autistic brain</a>. It covers structure, wiring, cells, chemical signals and genes, and rates how sure we can be about each.</p></li>
+        <li><time datetime="2026-12-23">23 Dec 2026</time><span class="news-k">Site</span><p>The menu now has separate ADHD and Autism sections. New page: <a href="autism-brain.html">The autistic brain</a>. It covers structure, wiring, cells, chemical signals and genes, and rates how sure we can be about each.</p></li>
         <li><time datetime="2026-12-23">23 Dec 2026</time><span class="news-k">Site</span><p>New page: <a href="autism-basics.html">Autism, explained</a>. It walks through the three official levels and what happened to Asperger's.</p></li>
         <li><time datetime="2026-12-23">23 Dec 2026</time><span class="news-k">Site</span><p>Set a working assumption for autism: for now, we treat difficulty starting and doing tasks as coming from ADHD, not from autism alone. It is <a href="autism.html#audhd-assume">a choice about focus, not a finding</a>, and many autistic people report otherwise. The push-and-pull study is on hold.</p></li>
         <li><time datetime="2026-12-23">23 Dec 2026</time><span class="news-k">Site</span><p>The program now covers autism and having both conditions. The new <a href="autism.html">Autism and AuDHD</a> page sets out the evidence, eight gaps and a proposed study. The main finding so far: claims that AuDHD is "more than the sum of its parts" have barely been tested.</p></li>
@@ -149,6 +162,6 @@
   </div>
 </footer>
 
-<script src="assets/app.js?v=d12bec9df9"></script>
+<script src="assets/app.js?v=7d6bb2a7fe"></script>
 </body>
 </html>

@@ -708,3 +708,7 @@ details.more { background: none; border: 0; border-top: 1px solid var(--line); b
 .ov-k { display: inline-block; width: 22px; margin: 0 6px 4px 0; border-top: 2px solid var(--accent); }
 .ov-ka { border-top: 2px dashed var(--ink-soft); }
 .ov-kb { margin-left: 12px; }
+
+/* Home: explore list grouped like the menu */
+.explore-k { margin: 28px 0 10px; }
+.grid + .explore-k { margin-top: 40px; }
