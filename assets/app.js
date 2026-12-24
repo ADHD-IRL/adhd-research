@@ -195,3 +195,17 @@ if (document.getElementById('interest')) {
 
   applyPreset('taxes');
 }
+
+// Autism levels: show one step at a time
+const lv = document.querySelector('[data-levels]');
+if (lv) {
+  const pick = lv.querySelector('.lv-pick');
+  pick.hidden = false;
+  lv.classList.add('lv-on');
+  pick.addEventListener('click', (e) => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    pick.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    lv.querySelectorAll('.lv-panel').forEach((p) => p.classList.toggle('is-on', p.dataset.lv === b.dataset.lv));
+  });
+}
